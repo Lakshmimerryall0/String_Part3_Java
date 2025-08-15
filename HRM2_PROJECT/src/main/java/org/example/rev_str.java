@@ -1,0 +1,17 @@
+package org.example;
+
+public class rev_str {
+
+    public static void main(String[] args) {
+        String str = "abcd";
+        String revStr ="";
+        char ch;
+        for (int i =0;i<str.length();i++)
+        {
+            ch=str.charAt(i);
+            revStr = ch + revStr;
+        }
+        System.out.println("Reverse the String: "+revStr);
+    }
+
+}
